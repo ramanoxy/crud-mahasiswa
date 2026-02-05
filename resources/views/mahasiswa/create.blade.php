@@ -1,6 +1,6 @@
 <h1>Tambah Mahasiswa</h1>
 
-<form method="POST" action="/mahasiswa">
+<form method="POST" action="{{ route('mahasiswa.store') }}">
     @csrf
 
     <div>

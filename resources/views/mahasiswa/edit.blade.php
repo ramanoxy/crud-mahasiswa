@@ -1,6 +1,6 @@
 <h1>Edit Mahasiswa</h1>
 
-<form method="POST" action="/mahasiswa/{{ $mahasiswa->id }}">
+<form method="POST" action="{{ route('mahasiswa.update', $mahasiswa->id) }}">
     @csrf
     @method('PUT')
 
